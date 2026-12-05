@@ -32,6 +32,7 @@ REPOS=(
   dj-pearson/desmoines-ai-pulse
   Pearson-Media/Printyx
   Pearson-Media/project-profit-radar
+  Pearson-Media/empty-stage-starter
 )
 if [ "$#" -gt 0 ]; then REPOS=("$@"); fi
 
